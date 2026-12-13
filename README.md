@@ -6,7 +6,6 @@
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Analysis](https://img.shields.io/badge/Analysis-Differential%20Expression-168B83)](#features)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Notebook validation](https://github.com/AdhishMazumder/DiffExpress/actions/workflows/notebook-check.yml/badge.svg)](https://github.com/AdhishMazumder/DiffExpress/actions/workflows/notebook-check.yml)
 
 ## Overview
 
@@ -180,7 +179,7 @@ See [`requirements.txt`](requirements.txt).
 
 ## Citation
 
-If you use or adapt this workflow, cite the repository version used in your analysis. For a persistent DOI, create a versioned release and archive it with Zenodo.
+If you use or adapt this workflow, cite the repository version used in your analysis.
 
 ```bibtex
 @software{mazumder_diffexpress,
